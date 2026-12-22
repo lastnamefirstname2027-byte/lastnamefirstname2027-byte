@@ -5,8 +5,7 @@
 </picture>
 </p>
 
-I build web apps end to end, and lately I've been building multiplayer games and the pipelines that ship them. I'm also learning my way through machine learning, RAG and agentic AI. More of my web projects are at [@vibhu0055](https://github.com/vibhu0055).
-
+I build web apps end to end, and lately I've been building multiplayer games and the pipelines that ship them. I'm also learning my way through machine learning, RAG and agentic AI. 
 ## Lab Games
 
 A multiplayer arcade made for the PCs on a lab network. Open the link, pick a game, and you're in with everyone else. Here they are in action:
@@ -49,10 +48,3 @@ Jenkins builds the image, pushes it to Docker Hub and rolls it out on Kubernetes
 <tr><td><b>AI and data</b></td><td>NumPy, pandas, Gemini API</td></tr>
 <tr><td><b>Learning now</b></td><td>Deep learning, RAG, agentic AI</td></tr>
 </table>
-
-## More projects
-
-- [**MindMeals**](https://github.com/vibhu0055/Mind-Meals): school nutrition and health management, built with React, Express and PostgreSQL.
-- [**AssetHub**](https://github.com/vibhu0055/AssetHub): crypto and stock tracker with portfolio insights. [Try it live](https://vibhu0055.github.io/AssetHub/).
-- [**Portfolio Tracker**](https://github.com/vibhu0055/Portfolio-tracker): investment and profit/loss dashboard. [Try it live](https://vibhu0055.github.io/Portfolio-tracker/).
-- [**Repo Metrics**](https://github.com/vibhu0055/Repo-Metrics): analytics for any GitHub repository.
